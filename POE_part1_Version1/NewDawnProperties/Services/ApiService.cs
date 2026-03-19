@@ -8,7 +8,7 @@ namespace NewDawnProperties.Services
     public class ApiService
     {
         private readonly HttpClient _client;
-        private readonly string _firebaseKey = "AIzaSyAPvCRpwZR9m59ZSTbl8WTXtIVGLOY5evg";
+        private readonly string _firebaseKey = "example";
 
         public ApiService(HttpClient client)
         {
