@@ -1,0 +1,84 @@
+﻿@{
+    ViewData["Title"] = "Payments";
+    Layout = "_Layout";
+}
+
+<div class="tenant-wrapper">
+
+    <div class="tenant-navbar">
+        <a href="/Tenant/TenantDashboard">Home</a>
+        <a href="/Tenant/PropertyListings">Property Listings</a>
+        <a href="/Tenant/MyLease">My Lease</a>
+        <a href="/Tenant/Payments" class="active">Payments</a>
+        <a href="/Tenant/MaintenanceRequests">Maintenance Requests</a>
+    </div>
+
+    <div class="tenant-content">
+
+        <h1 class="payments-header">Payments</h1>
+        <p class="payments-subtitle">Manage your rent payments and view your payment history.</p>
+
+        <div class="payment-container">
+
+            <div class="payment-form">
+                <h2>Make a Payment</h2>
+
+                <label>Payment Amount</label>
+                <input type="text" placeholder="Enter amount (e.g. 7500)" />
+
+                <label>Card Number</label>
+                <input type="text" placeholder="1234 5678 9012 3456" />
+
+                <label>Expiry Date</label>
+                <input type="text" placeholder="MM/YY" />
+
+                <label>CVV</label>
+                <input type="text" class="cvv-input" placeholder="123" />
+
+                <button class="make-payment-btn">
+                    Pay Now
+                </button>
+            </div>
+
+            <div class="past-payments">
+                <h3>Past Payments</h3>
+
+                <div class="payment-history">
+
+                    <div class="payment-item">
+                        <div>
+                            <strong>R 7,500</strong><br />
+                            <small>Paid on 01 Nov 2025</small>
+                        </div>
+                        <span class="status paid">Paid</span>
+                    </div>
+
+                    <div class="payment-item">
+                        <div>
+                            <strong>R 7,500</strong><br />
+                            <small>Paid on 01 Oct 2025</small>
+                        </div>
+                        <span class="status paid">Paid</span>
+                    </div>
+
+                    <div class="payment-item">
+                        <div>
+                            <strong>R 7,500</strong><br />
+                            <small>Paid on 01 Sep 2025</small>
+                        </div>
+                        <span class="status overdue">Late</span>
+                    </div>
+
+                    <div class="payment-item">
+                        <div>
+                            <strong>R 7,500</strong><br />
+                            <small>Paid on 01 Aug 2025</small>
+                        </div>
+                        <span class="status paid">Paid</span>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+</div>

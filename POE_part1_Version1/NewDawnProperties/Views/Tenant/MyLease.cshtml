@@ -1,0 +1,106 @@
+﻿@{
+    ViewData["Title"] = "My Lease";
+    Layout = "_Layout";
+}
+
+<div class="tenant-wrapper">
+
+    <div class="tenant-navbar">
+        <a href="/Tenant/TenantDashboard">Home</a>
+        <a href="/Tenant/PropertyListings">Property Listings</a>
+        <a href="/Tenant/MyLease" class="active">My Lease</a>
+        <a href="/Tenant/Payments">Payments</a>
+        <a href="/Tenant/MaintenanceRequests">Maintenance Requests</a>
+    </div>
+
+    <div class="tenant-content">
+
+        <h2 class="lease-header">My Lease Agreement</h2>
+        <p class="lease-subtitle">Overview of your current rental contract</p>
+
+        <div class="lease-summary-card">
+
+            <div class="lease-info">
+                <h3>Property Details</h3>
+
+                <div class="lease-info-grid">
+                    <div>
+                        <label>Property:</label>
+                        <span>Sunset Villas</span>
+                    </div>
+
+                    <div>
+                        <label>Unit Number:</label>
+                        <span>14B</span>
+                    </div>
+
+                    <div>
+                        <label>Property ID:</label>
+                        <span>PR-2025-114</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lease-info">
+                <h3>Lease Terms</h3>
+
+                <div class="lease-info-grid">
+                    <div>
+                        <label>Lease Status:</label>
+                        <span class="active-status">Active</span>
+                    </div>
+
+                    <div>
+                        <label>Start Date:</label>
+                        <span>01 July 2024</span>
+                    </div>
+
+                    <div>
+                        <label>End Date:</label>
+                        <span>30 June 2026</span>
+                    </div>
+
+                    <div>
+                        <label>Rent Amount:</label>
+                        <span>R 7,500 / month</span>
+                    </div>
+
+                    <div>
+                        <label>Security Deposit:</label>
+                        <span>R 9,000</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lease-info">
+                <h3>Renewal & Notices</h3>
+
+                <div class="lease-info-grid">
+                    <div>
+                        <label>Lease Renewal Date:</label>
+                        <span>01 May 2026</span>
+                    </div>
+
+                    <div>
+                        <label>Notice Required:</label>
+                        <span>30 Days</span>
+                    </div>
+
+                    <div>
+                        <label>Next Inspection:</label>
+                        <span>12 December 2025</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- ACTION BUTTONS -->
+        <div class="lease-buttons">
+            <button class="download-btn">Download Lease PDF</button>
+            <button class="contact-btn">Contact Landlord</button>
+        </div>
+
+    </div>
+
+</div>

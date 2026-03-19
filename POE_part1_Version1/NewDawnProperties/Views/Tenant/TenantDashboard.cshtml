@@ -1,0 +1,78 @@
+﻿@{
+    ViewData["Title"] = "Tenant Dashboard";
+    Layout = "_Layout";
+}
+
+<div class="tenant-wrapper">
+
+    <div class="tenant-navbar">
+        <a href="/Tenant/TenantDashboard">Home</a>
+        <a href="/Tenant/PropertyListings">Property Listings</a>
+        <a href="/Tenant/MyLease">My Lease</a>
+        <a href="/Tenant/Payments">Payments</a>
+        <a href="/Tenant/MaintenanceRequests">Maintenance Requests</a>
+    </div>
+
+    <div class="tenant-content">
+
+        <h2 class="dashboard-header">Welcome Back</h2>
+        <p class="dashboard-subtitle">Here is a quick overview of your tenant activity.</p>
+
+        <div class="dashboard-cards">
+
+            <div class="dashboard-card rent-status">
+                <h3>Rent Status</h3>
+
+                <p><strong>Status:</strong> <span class="paid">Paid</span></p>
+                <p><strong>Amount:</strong> R 7,500</p>
+                <p><strong>Next Payment:</strong> 01 Dec 2025</p>
+            </div>
+
+            <div class="dashboard-card lease-info">
+                <h3>Lease Summary</h3>
+
+                <p><strong>Property:</strong> Sunset Villas, Apt 14B</p>
+                <p><strong>Lease End:</strong> 30 June 2026</p>
+                <p><strong>Landlord:</strong> Mr. Johnson</p>
+            </div>
+
+            <div class="dashboard-card maintenance">
+                <h3>Maintenance Requests</h3>
+
+                <ul>
+                    <li>
+                        <strong>Leaking Tap</strong><br />
+                        <small>Status: In Progress</small>
+                    </li>
+
+                    <li>
+                        <strong>Kitchen Light Fault</strong><br />
+                        <small>Status: Waiting for Technician</small>
+                    </li>
+
+                    <li>
+                        <strong>Broken Wardrobe Hinge</strong><br />
+                        <small>Status: Completed</small>
+                    </li>
+                </ul>
+
+                <button class="report-problem-btn"
+                        onclick="window.location.href='/Tenant/MaintenanceRequests'">
+                    Report New Issue
+                </button>
+            </div>
+
+        </div>
+
+        <div class="announcement-box">
+            <h3>📢 Announcements</h3>
+
+            <ul>
+                <li>Water maintenance scheduled for 25 Nov 2025.</li>
+                <li>Monthly property inspection on 3 Dec 2025.</li>
+                <li>Holiday office hours apply from 15 Dec — 5 Jan.</li>
+            </ul>
+        </div>
+
+    </div>
+</div>

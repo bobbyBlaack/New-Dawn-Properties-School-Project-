@@ -1,0 +1,76 @@
+New Dawn Properties – Setup & Installation Guide
+
+Welcome to New Dawn Properties, a real estate management ecosystem built for managers, administrators, caretakers, and property owners to communicate and collaborate seamlessly.
+
+This guide will walk you through the requirements and steps needed to run both the Web Application and the Android Application without errors.
+
+System Requirements
+
+Before running the app, please ensure your system meets the following minimum requirements:
+
+Hardware
+
+10 GB of available storage
+
+8 GB RAM or more
+
+Network
+
+Internet connection of at least 5 Mbps upload and download
+
+Software
+
+INSTALL THE AI FIRST
+
+Visual Studio (latest recommended)
+
+Android device for testing the mobile app
+
+Ollama installed for AI functionality
+
+Web Application Setup
+
+Navigate to the folder:
+POE_part1_Version1
+
+This directory contains the web application. Open it using Visual Studio.
+
+Locate the file named SQLite.zip, unzip it, and place its contents at the same directory level as the other project files.
+
+Start the AI service:
+
+Open Command Prompt
+
+Run:
+
+Ollama serve
+
+
+Once everything is in place, open the project in your IDE and click Run.
+The web application should start successfully.
+
+Android Application Setup
+
+Locate the provided APK file.
+
+Transfer it to your Android device.
+
+Install the APK (you may need to allow installations from unknown sources).
+
+Open the app and begin using New Dawn Properties.
+
+About New Dawn Properties
+
+New Dawn Properties is a modern real estate platform designed to create a unified ecosystem where:
+
+Managers
+
+Administrators
+
+Caretakers
+
+Property owners
+
+can communicate, collaborate, and operate harmoniously.
+
+The system leverages AI (via Ollama) and efficient data handling to streamline operations across the property lifecycle.

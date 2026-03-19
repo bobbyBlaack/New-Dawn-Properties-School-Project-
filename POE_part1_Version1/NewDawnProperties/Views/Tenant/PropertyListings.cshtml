@@ -1,0 +1,82 @@
+﻿@model List<NewDawnProperties.Models.PropertyModel>
+
+@{
+    ViewData["Title"] = "Property Listings";
+    Layout = "_Layout";
+}
+
+<div class="tenant-wrapper">
+
+    <div class="tenant-navbar">
+        <a href="/Tenant/TenantDashboard">Home</a>
+        <a href="/Tenant/PropertyListings" class="active">Property Listings</a>
+        <a href="/Tenant/MyLease">My Lease</a>
+        <a href="/Tenant/Payments">Payments</a>
+        <a href="/Tenant/MaintenanceRequests">Maintenance Requests</a>
+    </div>
+
+    <div class="tenant-content">
+
+        <h1 class="listings-header">Available Properties</h1>
+
+        <div class="filters-container">
+            <div class="filter-section">
+                <h3>Price Range</h3>
+                <div class="price-inputs">
+                    <input type="text" placeholder="Min" />
+                    <span>-</span>
+                    <input type="text" placeholder="Max" />
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Rooms</h3>
+                <input type="text" placeholder="Any" />
+            </div>
+
+            <div class="filter-section">
+                <h3>Location</h3>
+                <select>
+                    <option>All</option>
+                    <option>Blue Hills</option>
+                    <option>Ridgeway</option>
+                    <option>Florida</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="listings-grid">
+
+            <div class="listing-card">
+                <div class="listing-image" style="background-image:url('https://images.pexels.com/photos/106399/pexels-photo-106399.jpeg');"></div>
+                <h3>Sunset Villas</h3>
+                <p class="listing-address">14 Ridgeway Avenue, Blue Hills</p>
+                <p class="listing-price">R 7,800 / month</p>
+                <p class="listing-status available">Available</p>
+                <p class="listing-info">2 Beds • 1 Bath • Parking Included</p>
+                <a href="#" class="details-link">More details</a>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image" style="background-image:url('https://images.pexels.com/photos/1643383/pexels-photo-1643383.jpeg');"></div>
+                <h3>Oakwood Heights</h3>
+                <p class="listing-address">8 Florida Road, Florida</p>
+                <p class="listing-price">R 6,500 / month</p>
+                <p class="listing-status unavailable">Not Available</p>
+                <p class="listing-info">1 Bed • 1 Bath • Secure Estate</p>
+                <a href="#" class="details-link">More details</a>
+            </div>
+
+            <div class="listing-card">
+                <div class="listing-image" style="background-image:url('https://images.pexels.com/photos/259588/pexels-photo-259588.jpeg');"></div>
+                <h3>Pine Crest Apartments</h3>
+                <p class="listing-address">21 Forest Lane, Ridgeway</p>
+                <p class="listing-price">R 9,200 / month</p>
+                <p class="listing-status available">Available</p>
+                <p class="listing-info">3 Beds • 2 Baths • Balcony View</p>
+                <a href="#" class="details-link">More details</a>
+            </div>
+
+        </div>
+    </div>
+</div>

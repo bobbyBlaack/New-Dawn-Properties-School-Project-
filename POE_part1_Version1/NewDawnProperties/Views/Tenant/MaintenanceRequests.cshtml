@@ -1,0 +1,45 @@
+﻿@{
+    ViewData["Title"] = "Maintenance Requests";
+    Layout = "_Layout";
+}
+
+<div class="tenant-wrapper">
+    <div class="tenant-navbar">
+        <a href="/Tenant/TenantDashboard">Home</a>
+        <a href="/Tenant/PropertyListings">Property Listings</a>
+        <a href="/Tenant/MyLease">My Lease</a>
+        <a href="/Tenant/Payments">Payments</a>
+        <a href="/Tenant/MaintenanceRequests">Maintenance Requests</a>
+    </div>
+
+    <div class="tenant-content">
+        <h1 class="maintenance-header">Maintenance Request</h1>
+
+        <form class="maintenance-form-container">
+
+            <label>Issue Type:</label>
+            <select class="issue-type">
+                <option value="">Select Issue Type</option>
+                <option value="Plumbing">Plumbing</option>
+                <option value="Electrical">Electrical</option>
+                <option value="Appliance">Appliance</option>
+                <option value="Structural">Structural</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <label>Urgency Level:</label>
+            <select class="issue-type">
+                <option value="">Select Urgency Level</option>
+                <option value="1">Normal</option>
+                <option value="2">Medium</option>
+                <option value="3">High</option>
+            </select>
+
+            <textarea class="issue-description">Description</textarea>
+
+            <button class="send-request-btn">Send Request</button>
+        </form>
+
+    </div>
+</div>
+

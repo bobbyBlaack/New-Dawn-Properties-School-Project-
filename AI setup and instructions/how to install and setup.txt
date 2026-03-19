@@ -1,0 +1,9 @@
+https://ollama.com/download/windows
+
+Unzip and install the ollama app
+
+open your command prompt and type:
+
+ollama pull llama3.2
+
+congrats! The AI is ready once it is installed
